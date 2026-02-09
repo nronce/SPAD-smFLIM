@@ -1,4 +1,4 @@
-# SPAD512 Single-Molecule Lifetime Extraction
+# SPAD512 Single-Molecule Lifetime Imaging
 
 Release notebook for extracting single-molecule lifetimes from gated SPAD512 camera data (Pi Imaging). This is an updated, example-focused version of the original analysis, refined with the help of an AI assistant. Use it as a reference implementation and adapt it to your dataset and acquisition settings.
 
